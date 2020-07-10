@@ -49,7 +49,7 @@ Using the predict_classes function, I have predicted the target label and in the
 **We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens**
 
 **CODE:**
-I have added 2 more hidden layers with 512 neurons each.
+I have changed hidden layers to 4 with each having 512, 512, 600 10 neurons.
 
 The tanh function is nonlinear in nature, so we can stack layers and it is bound to the range (-1, 1).
 
