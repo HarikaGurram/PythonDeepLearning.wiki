@@ -51,11 +51,7 @@ Using the predict_classes function, I have predicted the target label and in the
 **CODE:**
 I have added 2 more hidden layers with 512 neurons each.
 
-The Relu activation function is responsible for transforming the summed weighted input from the node into the activation of the node or output for that input.
-
 The tanh function is nonlinear in nature, so we can stack layers and it is bound to the range (-1, 1).
-
-The sigmoid function takes any range real number and returns the output value which falls in the range of 0 to 1 and the output value is expected to be in the range of -1 to 1. The sigmoid function produces an “S” shaped curve.
 
 The Softmax function is used for prediction in multi-class models where it returns probabilities of each class in a group of different classes, with the target class having the highest probability.
 
