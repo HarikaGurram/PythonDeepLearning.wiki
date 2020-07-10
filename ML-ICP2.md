@@ -35,7 +35,7 @@ After evaluating the model, using the below code and the variables, loss and val
 
 **CODE:**
 
-Using the predict_classes function, I have predicted the target label and in the following code I have shown the 20th test image.
+Using the predict_classes function, I have predicted the target label and in the following code I have shown the 0th test image.
 
 ![](https://github.com/HarikaGurram/PythonDeepLearning/blob/master/ML-ICP2/Screenshots/2_code.1.PNG)
 ![](https://github.com/HarikaGurram/PythonDeepLearning/blob/master/ML-ICP2/Screenshots/2_code.2.PNG)
